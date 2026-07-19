@@ -122,8 +122,12 @@ Exit
 - Live task summary panel
 
 ## Screenshots
-See `/screenshots/console` and `/screenshots/gui` — menu, CRUD outputs,
-sorting/filtering, and restart-persistence proof for both editions.
+![outputs](outputs/1.png)
+![outputs](outputs/2.png)
+![outputs](outputs/3.png)
+![outputs](outputs/4.png)
+![outputs](outputs/5.png)
+![outputs](outputs/6.png)
 
 ## Limitations
 - CSV storage (not suited for large-scale/multi-user use)
