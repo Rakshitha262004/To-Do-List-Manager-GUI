@@ -1,0 +1,5 @@
+id,title,description,priority,category,status,dueDate,createdDate,completedDate
+1,grocery buying,,MEDIUM,PERSONAL,COMPLETED,2026-07-19,2026-07-19,2026-07-19
+2,medicene,buying,LOW,PERSONAL,PENDING,2026-07-20,2026-07-19,
+3,makeup,,HIGH,PERSONAL,PENDING,2026-07-21,2026-07-19,
+4,study material,for exam,CRITICAL,STUDY,PENDING,2026-07-22,2026-07-19,
